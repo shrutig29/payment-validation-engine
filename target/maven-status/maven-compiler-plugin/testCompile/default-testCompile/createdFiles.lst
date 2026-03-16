@@ -1,0 +1,9 @@
+com/pages/AccountSummaryPage.class
+com/pages/BillPayPage.class
+com/bank/automation/AppTest.class
+com/runners/TestRunner.class
+com/pages/LoginPage.class
+com/stepdefinitions/LoginSteps.class
+com/base/BaseTest.class
+com/stepdefinitions/TransformationSteps.class
+com/stepdefinitions/BillPaySteps.class

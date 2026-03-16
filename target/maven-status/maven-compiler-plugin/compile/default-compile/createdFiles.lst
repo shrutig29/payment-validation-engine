@@ -1,0 +1,8 @@
+com/bank/automation/App.class
+com/models/SwiftMessage.class
+com/validators/DataIntegrityManager.class
+com/converters/UItoMT103Converter.class
+com/converters/MT103ToISOConverter.class
+com/validators/SchemaValidator.class
+com/models/PaymentRequest.class
+com/models/PaymentData.class
